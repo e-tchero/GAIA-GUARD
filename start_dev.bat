@@ -1,0 +1,6 @@
+@echo off
+echo Setting Execution Policy...
+powershell -Command "Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force"
+echo Starting GaiaGuard...
+npm run dev
+pause
